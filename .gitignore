@@ -8,9 +8,13 @@ node_modules/
 dist/
 web-build/
 expo-env.d.ts
-playwright-report/
-test-results/
-.features-gen/
+
+# Playwright
+/playwright-report/
+/blob-report/
+/test-results/
+/.features-gen/
+/playwright/.cache/
 
 # Native
 .kotlin/
